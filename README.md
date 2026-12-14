@@ -115,6 +115,8 @@ The interface starts in Figma and stays in sync with the code.
 **[Browse it live →](https://gymmi.studiomiele.design/design-system)** The design system is published as a brand book: foundations, then every component grouped by what it does (actions, inputs, identity and status, navigation, overlays, content, feedback, communication).
 Each component page shows the real React component with interactive controls, its variants, a states table (trigger, preview, what changes and which tokens), sizes, do and don't examples, accessibility notes and the code to use it.
 
+[![Design system, Logo page](assets/screens/design-system/01-logo.jpg)](https://gymmi.studiomiele.design/design-system/logo)
+
 - **Variables first.** Colour, spacing and radius collections in a Figma library become `tokens.css`, mapped into Tailwind with `@theme`. The components never carry a raw hex value.
 - **One Figma component, one React component.** 31 UI components in `components/ui`, each matched to its Figma twin.
 - **A living catalogue.** The same pages are the reference for checking code against the Figma library, with the Figma node and the source file at the foot of every page.
