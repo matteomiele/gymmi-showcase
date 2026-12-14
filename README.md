@@ -9,8 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://gymmi.studiomiele.design/design-system"><strong>Explore the live design system →</strong></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/status-private_beta-FF6B1F" alt="Status: private beta">
-  <img src="https://img.shields.io/badge/release-v0.0.16-181818" alt="Release v0.0.16">
+  <img src="https://img.shields.io/badge/release-v0.0.24-181818" alt="Release v0.0.24">
   <img src="https://img.shields.io/badge/languages-IT_%7C_EN-181818" alt="Languages: Italian and English">
   <img src="https://img.shields.io/badge/source-private-181818" alt="Source: private">
 </p>
@@ -108,9 +112,12 @@ Multi-tenancy is planned after the staging test with the first trainer.
 
 The interface starts in Figma and stays in sync with the code.
 
+**[Browse it live →](https://gymmi.studiomiele.design/design-system)** The design system is published as a brand book: foundations, then every component grouped by what it does (actions, inputs, identity and status, navigation, overlays, content, feedback, communication).
+Each component page shows the real React component with interactive controls, its variants, a states table (trigger, preview, what changes and which tokens), sizes, do and don't examples, accessibility notes and the code to use it.
+
 - **Variables first.** Colour, spacing and radius collections in a Figma library become `tokens.css`, mapped into Tailwind with `@theme`. The components never carry a raw hex value.
 - **One Figma component, one React component.** 31 UI components in `components/ui`, each matched to its Figma twin.
-- **A living catalogue.** A `/dev` area shows every token and component variant next to the Figma library, in the same order.
+- **A living catalogue.** The same pages are the reference for checking code against the Figma library, with the Figma node and the source file at the foot of every page.
 - **Restraint with colour.** Orange marks only what the client still has to do, plus the "today" marker. One orange element per card at most.
 - **Type.** Geist for text and UI, Geist Mono for numbers, dates and metadata.
 - **Motion.** Short presets in one file, spring physics with Motion, full respect for `prefers-reduced-motion`.
@@ -233,13 +240,14 @@ I worked as product designer, design system owner and tech lead. Claude Code wro
 - **Architecture Decision Records.** 15 ADRs explain why the code looks the way it does, from the static SPA to the email queue.
 - **One place per piece of information.** A handover file for the current state, a page per app area, a changelog per release and GitHub Issues for bugs and ideas.
 - **Figma and code in both directions.** New tokens added in code go back into the Figma library, and the library publishes to the app.
-- **Small releases.** 16 tagged releases from the first commit to the public homepage, each one tested in the browser at 1440 px and 390 px.
+- **Small releases.** 24 tagged releases from the first commit to the public design system, each one tested in the browser at 1440 px and 390 px.
 
 ## Roadmap
 
 - [x] Client area, trainer area, Kanban, credits and notifications
 - [x] English interface per user
 - [x] Public homepage in Italian and English
+- [x] Public design system
 - [ ] Staging test with the first trainer and real clients
 - [ ] Multi-tenant platform for several trainers
 - [ ] Online payments for clients
